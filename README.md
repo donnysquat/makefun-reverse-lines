@@ -1,9 +1,14 @@
 # Reverse the lines of a file
 
+[![make.fun competition](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/donnysquat/makefun-reverse-lines/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/donnysquat/makefun-reverse-lines/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+
+Bounty: https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c
+
 Node 22 program for the make.fun bounty "First to pass: reverse the lines of a file".
 
 ## Run
-
 ```bash
 node main.ts <input-file-path>
 ```
